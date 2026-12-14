@@ -32,7 +32,7 @@
   if (C.whatsapp) {
     var w = document.createElement('a');
     w.className = 'btn alt'; w.target = '_blank'; w.rel = 'noopener';
-    w.href = 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent('Assalamu alaikum, I will, in sha Allah, attend the nikkah of Roshan Saffeha J & Abdul Khader P A on ' + dn + ' ' + mo + ' ' + yr + '.');
+    w.href = 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent('Assalamu alaikum, I will, in sha Allah, attend the nikkah of Saffeha & Abdul Khader on ' + dn + ' ' + mo + ' ' + yr + '.');
     w.textContent = 'Confirm on WhatsApp';
     contact.appendChild(w);
   }
@@ -44,7 +44,7 @@
     s.src = 'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';
     s.onload = function () {
       try {
-        new window.QRCode($('#qrbox'), { text: C.mapsLink, width: 150, height: 150, colorDark: '#0f4a3c', colorLight: '#ffffff' });
+        new window.QRCode($('#qrbox'), { text: C.mapsLink, width: 150, height: 150, colorDark: '#4a1220', colorLight: '#ffffff' });
       } catch (e) { $('#qrcard').style.display = 'none'; }
     };
     s.onerror = function () { $('#qrcard').style.display = 'none'; };
@@ -170,11 +170,11 @@
     var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Nikkah Invitation//EN', 'BEGIN:VEVENT',
       'UID:' + start.getTime() + '@nikkah-invitation', 'DTSTAMP:' + f(new Date()),
       'DTSTART:' + f(start),
-      'SUMMARY:Nikkah of Roshan Saffeha J & Abdul Khader P A', 'LOCATION:' + loc,
+      'SUMMARY:Nikkah of Saffeha & Abdul Khader', 'LOCATION:' + loc,
       'DESCRIPTION:With the blessings of our families, we invite you to our nikkah. In sha Allah.', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     var a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
-    a.download = 'nikkah-roshan-abdulkhader.ics';
+    a.download = 'nikkah-saffeha-abdulkhader.ics';
     document.body.appendChild(a); a.click(); a.remove();
   });
 
@@ -225,7 +225,7 @@
   /* ---------- share ---------- */
   $('#shareBtn').addEventListener('click', function () {
     var data = {
-      title: 'Nikkah invitation · Roshan Saffeha J & Abdul Khader P A',
+      title: 'Nikkah invitation · Saffeha & Abdul Khader',
       text: 'You are warmly invited to the nikkah on ' + dn + ' ' + mo + ' ' + yr + ', in sha Allah.',
       url: location.href
     };
