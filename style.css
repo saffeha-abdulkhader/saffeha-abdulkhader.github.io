@@ -219,3 +219,8 @@ body.opened #dock{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 #invite .mihrab{margin-top:40px}
 #invite .eyebrow + .host{margin-top:10px}
 .mihrab .nm{font-size:clamp(21px,6.2vw,30px)}
+
+/* ---- palette variant B: maroon ---- */
+:root{--wine:#4a1220;--wine2:#2e0a14;--wine3:#6a1c2c}
+#intro{background:var(--pat),radial-gradient(ellipse at 50% 40%,#4a1220,#22060d 80%)}
+.seal{background:radial-gradient(circle at 35% 30%,#8a2a3c,#4a1220 70%)}
