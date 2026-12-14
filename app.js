@@ -169,7 +169,7 @@
     var loc = (C.venueName + ', ' + C.venueAddress).replace(/,/g, '\\,');
     var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Nikkah Invitation//EN', 'BEGIN:VEVENT',
       'UID:' + start.getTime() + '@nikkah-invitation', 'DTSTAMP:' + f(new Date()),
-      'DTSTART:' + f(start),
+      'DTSTART:' + f(start), 'DTEND:' + f(new Date(start.getTime() + (C.durationHours || 1) * 3600000)),
       'SUMMARY:Nikkah of Saffeha & Abdul Khader', 'LOCATION:' + loc,
       'DESCRIPTION:With the blessings of our families, we invite you to our nikkah. In sha Allah.', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     var a = document.createElement('a');
